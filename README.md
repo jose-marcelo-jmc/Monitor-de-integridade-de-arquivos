@@ -147,7 +147,3 @@ Detalhes de implementação:
 └── README.md
 ```
 
-## Autor
-
-**Seu Nome**
-[LinkedIn](https://www.linkedin.com/in/SEU-PERFIL) | [GitHub](https://github.com/SEU-USUARIO)
